@@ -15,6 +15,7 @@ wrapper used by CI).
   - [tools/run.sh](#toolsrunsh)
   - [rollup.config.js](#rollupconfigjs)
   - [\_config\_dev.yml](#_config_devyml)
+- [Previewing a Pull Request](#previewing-a-pull-request)
 - [Makefile Target Reference](#makefile-target-reference)
 - [Daily Development Workflow](#daily-development-workflow)
 - [Editing Assets](#editing-assets)
@@ -197,6 +198,29 @@ paginate: 10
 
 > **Tip:** Add `_config_dev.yml` to your global git ignore
 > (`~/.gitignore_global`) so it is never accidentally committed.
+
+---
+
+## Previewing a Pull Request
+
+To check a pull request locally before merging it:
+
+```bash
+make preview PR=1            # or: tools/preview-pr.sh 1
+tools/preview-pr.sh my-branch --port 4001
+```
+
+The script:
+
+1. Fetches the PR from GitHub into its own folder, `.pr-preview/pr-<N>` (a git
+   worktree), so your current checkout and uncommitted work are untouched.
+2. Installs the Ruby version from `.ruby-version` with rbenv (if rbenv is
+   installed), then Bundler, the gems (shared in `vendor/bundle`), and the npm
+   packages (reinstalled only when `package-lock.json` changes).
+3. Runs `make serve` on the PR at <http://127.0.0.1:4000>.
+
+Options: `--port N`, `--build` (rebuild the JS bundles first), `--no-serve`
+(install only), `--clean` (delete all preview folders).
 
 ---
 
