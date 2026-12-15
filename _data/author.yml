@@ -54,4 +54,18 @@ services_offered: |
 github: bam241
 linkedin: baptiste-mouginot-75992520
 email: bam.sci.consulting@gmail.com
-phone: +33 6 52 52 52 52
+phone: +33 6 52 05 52 33
+
+# Legal business details (shown in the footer and on the Mentions légales page)
+business:
+  legal_name: Baptiste Mouginot
+  legal_form: EI
+  legal_form_long: Entrepreneur individuel
+  trade_name: BaM Scientific Consulting
+  siren: 912 193 182
+  siret: 912 193 182 00058
+  ape: 71.12B – Ingénierie, études techniques
+  address_street: 11 chemin de la Coutoule
+  address_city: 43000 Espaly-Saint-Marcel
+  address_country: France
+  vat_number: FR38912193182
