@@ -8,3 +8,18 @@
 ';
 
 /* append your custom style below */
+/* Footer: room for the legal business line */
+footer {
+  height: auto !important;
+  min-height: 5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  flex-wrap: wrap;
+  row-gap: 0.25rem;
+}
+
+footer .footer-legal {
+  flex-basis: 100%;
+  order: 3;
+  font-size: 0.75rem;
+}
