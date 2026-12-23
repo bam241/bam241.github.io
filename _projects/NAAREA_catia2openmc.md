@@ -7,7 +7,7 @@ description: "I developed a software interface between Catia and OpenMC for NAAR
 short_description: "I developed a Catia-OpenMC interface for NAAREA that automates the creation of nuclear simulation datasets from complex CAD geometries, supporting various mesh types and handling intricate material and boundary condition details. This robust, modular Python tool, built with software engineering best practices, ensures portability and simplifies future adaptations to evolving simulation needs."
 
 start_date: 2022-06-01
-end_date: 2022-09-31
+end_date: 2022-09-30
 
 client: "NAAREA"
 
