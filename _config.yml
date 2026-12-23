@@ -175,8 +175,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - node_modules
-  - README.md
-  - LICENSE
+  - Makefile
+  - Rakefile
+  - watch.rb
   - CNAME
   - .git
   - .github

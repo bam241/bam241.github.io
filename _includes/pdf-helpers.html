@@ -8,17 +8,22 @@
          * Fetches the PDF base64 string, using sessionStorage cache if available.
          * Falls back to a live fetch if the cache is empty.
          *
+         * @param   {string} [lang='en'] - CV language, 'en' or 'fr'.
          * @returns {Promise<string>} Resolves with the base64 PDF string.
          */
-        window.getPDFData = async function () {
-            const cached = sessionStorage.getItem(CACHE_KEY);
+        window.getPDFData = async function (lang = 'en') {
+            const isFrench = lang === 'fr';
+            const cacheKey = isFrench ? CACHE_KEY + '_fr' : CACHE_KEY;
+            const url = isFrench ? APPS_SCRIPT_URL + '?lang=fr' : APPS_SCRIPT_URL;
+
+            const cached = sessionStorage.getItem(cacheKey);
             if (cached) return cached;
 
-            const response = await fetch(APPS_SCRIPT_URL, { redirect: 'follow' });
+            const response = await fetch(url, { redirect: 'follow' });
             const data = await response.json();
 
             if (data && data.pdf) {
-                sessionStorage.setItem(CACHE_KEY, data.pdf);
+                sessionStorage.setItem(cacheKey, data.pdf);
             }
 
             return data.pdf;

@@ -6,6 +6,9 @@ layout: page_no_right
         <a href="#" onclick="downloadPDF(); return false;" class="cta-button">
             <i class="fas fa-download"></i> Download Resume
         </a>
+        <a href="#" onclick="downloadPDF('fr'); return false;" class="cta-button ms-3" lang="fr">
+            <i class="fas fa-file-pdf"></i> CV en français
+        </a>
     </div>
     <div class="pdf-container">
         <iframe id="pdf-viewer" width="100%" height="800px" frameborder="0">
@@ -34,15 +37,17 @@ layout: page_no_right
      * Triggers a download of the PDF file.
      * Reuses the same cached data as the viewer via window.getPDFData()
      * to avoid a second network fetch.
+     *
+     * @param {string} [lang='en'] - CV language, 'en' or 'fr'.
      */
-    async function downloadPDF() {
+    async function downloadPDF(lang = 'en') {
         try {
-            const base64 = await window.getPDFData();
+            const base64 = await window.getPDFData(lang);
             const url = window.base64ToObjectURL(base64);
 
             const a = document.createElement('a');
             a.href = url;
-            a.download = 'CV_BAM241.pdf';
+            a.download = lang === 'fr' ? 'CV_BAM241_FR.pdf' : 'CV_BAM241.pdf';
             a.click();
         } catch (error) {
             console.error('Erreur téléchargement:', error);
