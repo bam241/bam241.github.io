@@ -33,9 +33,19 @@ icon: fas fa-info-circle
 
     {% assign biz = site.data.author.business %}
     {% if biz %}
-    <p class="text-muted small">
-        {{ biz.legal_name }} – {{ biz.legal_form }} · SIREN {{ biz.siren }} · {{ biz.address_street }}, {{ biz.address_city }}
-    </p>
+    <section class="business-section">
+        <h2 id="business-details">Business details</h2>
+        <ul>
+            <li><strong>Business name:</strong> {{ biz.trade_name }}</li>
+            <li><strong>Owner:</strong> {{ biz.legal_name }} – {{ biz.legal_form }} (<span lang="fr">{{ biz.legal_form_long }}</span>, sole proprietor)</li>
+            <li><strong>SIREN:</strong> {{ biz.siren }}</li>
+            <li><strong>SIRET:</strong> {{ biz.siret }}</li>
+            <li><strong>VAT number:</strong> {{ biz.vat_number }}</li>
+            <li><strong>Activity code (APE):</strong> <span lang="fr">{{ biz.ape }}</span></li>
+            <li><strong>Address:</strong> {{ biz.address_street }}, {{ biz.address_city }}, {{ biz.address_country }}</li>
+        </ul>
+        <p><a href="{{ '/mentions-legales/' | relative_url }}">Legal notice (in French)</a></p>
+    </section>
     {% endif %}
 </div>
 
