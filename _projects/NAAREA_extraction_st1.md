@@ -7,6 +7,7 @@ end_date: 2023-08-31
 client: "NAAREA"
 
 skills:
+    - Python
     - OpenMC
 categories:
     - Simulation
