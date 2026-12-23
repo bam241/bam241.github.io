@@ -42,7 +42,6 @@ icon: fas fa-info-circle
             <li><strong>SIRET:</strong> {{ biz.siret }}</li>
             <li><strong>VAT number:</strong> {{ biz.vat_number }}</li>
             <li><strong>Activity code (APE):</strong> <span lang="fr">{{ biz.ape }}</span></li>
-            <li><strong>Address:</strong> {{ biz.address_street }}, {{ biz.address_city }}, {{ biz.address_country }}</li>
         </ul>
         <p><a href="{{ '/mentions-legales/' | relative_url }}">Legal notice (in French)</a></p>
     </section>

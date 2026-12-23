@@ -34,7 +34,6 @@
       {{ biz.legal_name }} – {{ biz.legal_form }}
       {% if biz.trade_name %}({{ biz.trade_name }}){% endif %}
       · SIREN {{ biz.siren }}
-      · {{ biz.address_street }}, {{ biz.address_city }}
       {% if biz.vat_number %}· TVA {{ biz.vat_number }}{% endif %}
       · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a>
     </p>
