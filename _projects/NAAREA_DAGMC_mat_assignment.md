@@ -29,6 +29,7 @@ skills:
     - Python
     - C++
     - OpenMC
+    - DAGMC
     - Git
 categories:
     - Unit testing
