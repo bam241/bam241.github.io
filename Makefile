@@ -11,7 +11,7 @@ ifneq ("$(wildcard $(DEV_CONFIG))","")
 endif
 
 .DEFAULT_GOAL := help
-.PHONY: help check install install-ruby install-node build build-js build-timeline build-jekyll serve watch-js clean purge rebuild setup open
+.PHONY: help preview check install install-ruby install-node build build-js build-timeline build-jekyll serve watch-js clean purge rebuild setup open
 
 help:
 	@echo ''
@@ -28,6 +28,7 @@ help:
 	@printf '  %-22s %s\n' 'make watch-js'    'Watch and rebuild JS assets on change'
 	@printf '  %-22s %s\n' 'make check'       'Verify all required tools are installed'
 	@printf '  %-22s %s\n' 'make open'        'Open the local site in your browser'
+	@printf '  %-22s %s\n' 'make preview PR=N' 'Install deps and serve pull request N'
 	@echo ''
 
 check:
@@ -101,3 +102,7 @@ setup: check install build
 
 open:
 	@open $(LOCAL_URL) 2>/dev/null || echo 'Visit: $(LOCAL_URL)'
+
+preview:
+	@test -n "$(PR)" || { echo 'Usage: make preview PR=<number or branch>'; exit 1; }
+	@bash tools/preview-pr.sh $(PR)
