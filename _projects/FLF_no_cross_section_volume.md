@@ -16,3 +16,5 @@ categories:
     - Development
     - Nuclear Engineering
 ---
+
+Pull request: [openmc-dev/openmc#2690](https://github.com/openmc-dev/openmc/pull/2690)

@@ -27,10 +27,10 @@ title: "{{ page.title }}"
       {% if page.client %}
       <div class="mb-2">
         <strong>Client:</strong> 
-        {% if project.client.name %}
-            {{ project.client.name }}
+        {% if page.client.name %}
+            {{ page.client.name }}
         {% else %}
-            {{ project.client }}
+            {{ page.client }}
         {% endif %}
       </div>
       {% endif %}

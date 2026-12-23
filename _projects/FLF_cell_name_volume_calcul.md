@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "CellName on Vol Calculation"
-description: "Optimized OpenMC's initialization process by conditionally skipping cross-section and library validation checks during plotting mode. This modification improves performance and reduces unnecessary computational overhead when running visualization-only simulations, while maintaining full validation for standard nuclear physics calculations."
+description: "Improved OpenMC's volume calculation output by displaying the cell name, when one is defined, alongside its ID. This makes the results easier to read, while the output for unnamed cells and other domain types is unchanged."
 start_date: 2023-08-16
 end_date: 2023-08-18
 client:
@@ -16,3 +16,5 @@ categories:
     - Development
     - Nuclear Engineering
 ---
+
+Pull request: [openmc-dev/openmc#2652](https://github.com/openmc-dev/openmc/pull/2652)

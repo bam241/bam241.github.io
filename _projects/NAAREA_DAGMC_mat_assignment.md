@@ -37,3 +37,5 @@ categories:
     - Nuclear Engineering
 
 ---
+
+Pull request: [openmc-dev/openmc#3056](https://github.com/openmc-dev/openmc/pull/3056)
