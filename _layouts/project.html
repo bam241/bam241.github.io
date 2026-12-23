@@ -48,7 +48,7 @@ title: "{{ page.title }}"
         <div class="mb-2">
           <strong>Categories:</strong> 
           {% for category in page.categories %}
-            <a href="{{ site.baseurl }}/categories/{{ category | slugify }}/">{{ category }}</a>{% unless forloop.last %}, {% endunless %}
+            {{ category }}{% unless forloop.last %}, {% endunless %}
           {% endfor %}
         </div>
       {% endif %}

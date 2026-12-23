@@ -34,6 +34,10 @@ const swconf = {
 
       {%- comment -%} URLs containing the following prefixes will not be cached. {%- endcomment -%}
       urlPrefixes: [
+        {% if site.apps_script_url %}
+          {%- comment -%} The resume is generated live, so it must never be served from the cache. {%- endcomment -%}
+          '{{ site.apps_script_url }}',
+        {% endif %}
         {% if site.analytics.goatcounter.id != nil and site.pageviews.provider == 'goatcounter' %}
           'https://{{ site.analytics.goatcounter.id }}.goatcounter.com/counter/'
         {% endif %}
