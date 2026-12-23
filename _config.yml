@@ -106,6 +106,7 @@ pwa:
 
 paginate: 10
 
+url: "https://bam241.github.io"
 baseurl: ""
 
 # ------------ The following options are not recommended to be modified ------------------
