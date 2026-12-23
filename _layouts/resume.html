@@ -10,12 +10,6 @@ layout: page_no_right
             <i class="fas fa-file-pdf"></i> CV en français
         </a>
     </div>
-    {% assign biz = site.data.author.business %}
-    {% if biz %}
-    <p class="pdf-legal text-muted small text-center">
-        {{ biz.legal_name }} – {{ biz.legal_form }} · SIREN {{ biz.siren }} · {{ biz.address_street }}, {{ biz.address_city }}
-    </p>
-    {% endif %}
     <div class="pdf-container">
         <iframe id="pdf-viewer" width="100%" height="800px" frameborder="0">
         </iframe>

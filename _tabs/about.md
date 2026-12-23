@@ -30,6 +30,13 @@ icon: fas fa-info-circle
     <p>
         {{ site.data.author.description | markdownify }}
     </p>
+
+    {% assign biz = site.data.author.business %}
+    {% if biz %}
+    <p class="text-muted small">
+        {{ biz.legal_name }} – {{ biz.legal_form }} · SIREN {{ biz.siren }} · {{ biz.address_street }}, {{ biz.address_city }}
+    </p>
+    {% endif %}
 </div>
 
 <!-- Add Font Awesome for icons -->
