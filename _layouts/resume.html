@@ -6,6 +6,9 @@ layout: page_no_right
         <a href="#" onclick="downloadPDF(); return false;" class="cta-button">
             <i class="fas fa-download"></i> Download Resume
         </a>
+        <a href="{{ '/assets/pdf/CV_Baptiste_Mouginot_FR.pdf' | relative_url }}" class="cta-button ms-3" target="_blank" rel="noopener" hreflang="fr" lang="fr">
+            <i class="fas fa-file-pdf"></i> CV en français
+        </a>
     </div>
     {% assign biz = site.data.author.business %}
     {% if biz %}
